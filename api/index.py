@@ -13,7 +13,7 @@ app.add_middleware(
 )
 
 # Nakaturo na ito sa iyong local PC via Ngrok tunnel
-LOCAL_GATEWAY = "http://127.0.0.1:31415"
+LOCAL_GATEWAY = "https://undaunted-salon-obtuse.ngrok-free.dev"
 
 @app.get("/")
 @app.get("/api")
