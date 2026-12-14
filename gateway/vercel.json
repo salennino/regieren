@@ -1,0 +1,13 @@
+{
+  "function": {
+    "api/chat.js": {
+      "maxDuration": 300
+    },
+    "api/models.js": {
+      "maxDuration": 60
+    },
+    "api/images/generations.js": {
+      "maxDuration": 300
+    }
+  }
+}
